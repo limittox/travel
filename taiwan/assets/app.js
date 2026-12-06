@@ -61,12 +61,6 @@ if(hero) hero.addEventListener('click',e=>{
   const all=hero.querySelectorAll('.click-stamp'); if(all.length>14) all[0].remove();
 });
 
-// Central Mountain Range peaks along the island's spine.
-(function(){
-  let d='';
-  for(let i=0;i<15;i++){const t=i/14, x=318-t*150+Math.sin(i*1.7)*6, y=150+t*470; d+=`M${(x-6).toFixed(1)},${(y+4).toFixed(1)} L${x.toFixed(1)},${(y-4).toFixed(1)} L${(x+6).toFixed(1)},${(y+4).toFixed(1)} `}
-  const pk=document.getElementById('peaks'); if(pk) pk.innerHTML=`<path class="m-peak" d="${d}"/>`;
-})();
 const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');mo.unobserve(e.target)}}),{threshold:.35});
 const mp=document.getElementById('map'); if(mp) mo.observe(mp);
 

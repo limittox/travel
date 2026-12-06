@@ -159,28 +159,50 @@ section{padding:110px 0;position:relative}
 /* ───── ROUTE / MAP ───── */
 .route-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:50px;align-items:start}
 @media(max-width:900px){.route-wrap{grid-template-columns:1fr}}
-.map-card{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:14px;position:sticky;top:90px}
+.map-card{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:10px;position:sticky;top:90px}
 @media(max-width:900px){.map-card{position:relative;top:0}}
 .map-card svg{width:100%;height:auto;display:block;max-height:78vh}
 .map-legend{display:flex;flex-wrap:wrap;gap:14px;font-family:'DM Mono',monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);padding:10px 6px 2px;border-top:1px dashed var(--rule);margin-top:6px}
 .map-legend i{display:inline-block;width:26px;height:0;vertical-align:middle;margin-right:6px}
 .lg-hsr{border-top:3px solid var(--seal)} .lg-rail{border-top:2px dashed var(--ink)} .lg-boat{border-top:2.5px dotted var(--blue)} .lg-bus{border-top:2px dotted var(--green)}
-.m-island{fill:#efe2c6;stroke:var(--ink);stroke-width:2}
-.m-label{font-family:'Noto Serif TC',serif;font-weight:900;font-size:15px;fill:var(--ink)}
-.m-en{font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.08em;fill:var(--ink-dim)}
-.m-label,.m-en{paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}
-.m-sea{font-family:'Noto Serif TC',serif;font-weight:700;font-size:13px;fill:rgba(45,79,158,.55);letter-spacing:.3em}
-.m-sea-en{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.3em;fill:rgba(45,79,158,.55)}
-.m-dot{fill:var(--seal);stroke:var(--card);stroke-width:2}
+.map-card svg{border-radius:8px}
+.map-legend i.lg-stop{width:11px;height:11px;border-radius:50%;background:var(--seal)}
+.map-legend i.lg-day{width:9px;height:9px;border-radius:50%;background:var(--card);border:1.6px solid var(--ink)}
+.m-shallow{fill:none;stroke:#f4fbf8;stroke-linejoin:round}
+.m-shadow{fill:rgba(31,27,22,.16)}
+.m-island{fill:url(#mland)}
+.m-coast{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round}
+.m-islet{fill:#f8eed6;stroke:var(--ink);stroke-width:1.4}
+.m-range{fill:none;stroke-linecap:round;stroke-linejoin:round;filter:url(#mblur)}
+.m-high{filter:url(#mblur2)}
+.m-peak{fill:#dbe8cc;stroke:#1c6a4b;stroke-width:1.1;stroke-linejoin:round}
+.m-peak-s{fill:rgba(28,106,75,.6)}
+.m-snow{fill:#fffdf6}
+.m-grat{stroke:rgba(45,79,158,.16);stroke-width:1}
+.m-halo{paint-order:stroke;stroke:#f1e9cf;stroke-width:3px;stroke-linejoin:round}
+.m-tropic{stroke:rgba(31,27,22,.32);stroke-width:1;stroke-dasharray:2 5}
+.m-name{font-family:'Dela Gothic One',sans-serif;font-size:13px;fill:var(--ink)}
+.m-when{font-family:'DM Mono',monospace;font-size:9px;font-weight:500;letter-spacing:.05em;fill:var(--seal)}
+.m-side{font-family:'DM Mono',monospace;font-size:8.5px;font-weight:500;letter-spacing:.05em;fill:var(--ink)}
+.m-name,.m-when,.m-side{paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}
+.m-fine{font-family:'DM Mono',monospace;font-size:7.5px;letter-spacing:.12em;fill:var(--ink-2)}
+.m-title{font-family:'Dela Gothic One',sans-serif;font-size:19px;fill:var(--ink)}
+.m-title-zh{font-family:'Noto Serif TC',serif;font-weight:900;font-size:13px;fill:var(--seal)}
+.m-sea{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.42em;fill:rgba(45,79,158,.62)}
+.m-stop{fill:var(--seal);stroke:var(--card);stroke-width:2.2}
+.m-num{font-family:'Dela Gothic One',sans-serif;font-size:10px;fill:#fff;text-anchor:middle}
+.m-dot{fill:var(--card);stroke:var(--ink);stroke-width:1.6}
 .m-road{fill:none;stroke:var(--seal);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.m-case{stroke:var(--card);stroke-width:8}
 .map-card.go .m-road{transition:stroke-dashoffset 2.6s cubic-bezier(.6,.1,.3,1) .4s;stroke-dashoffset:0}
 .m-rail{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:6 5}
 .m-thin{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-dasharray:3 4}
 .m-boat{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-dasharray:1 5;stroke-linecap:round}
-.m-bus{fill:none;stroke:var(--green);stroke-width:2.2;stroke-dasharray:1 4;stroke-linecap:round}
+.m-bus{fill:none;stroke:var(--green);stroke-width:2.4;stroke-dasharray:1 4.5;stroke-linecap:round}
 .m-fade{opacity:0;transition:opacity .8s}
 .map-card.go .m-fade{opacity:1}
-.m-peak{fill:none;stroke:rgba(35,128,91,.55);stroke-width:1.4}
+/* the map is drawn smaller on phones, so its labels get bigger */
+@media(max-width:560px){.m-name{font-size:14px}.m-when,.m-side{font-size:10.5px;letter-spacing:.02em}.m-num{font-size:11px}}
 
 .stations{display:flex;flex-direction:column;gap:14px}
 .station{background:#fff;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:0 8px 18px -14px rgba(31,27,22,.5)}
@@ -358,8 +380,6 @@ section{padding:110px 0;position:relative}
 .t-pt{display:flex;flex-direction:column-reverse}
 .t-pt .city{font-size:.78rem;font-weight:700;color:var(--ink-dim);margin-top:5px}
 .t-pt .code{font-size:1.15rem;font-weight:500;color:var(--ink);margin-top:0}
-.m-label{font-size:8.5px;font-weight:700;fill:var(--ink-dim)}
-.m-en{font-size:9.5px;font-weight:500;fill:var(--ink)}
 .st-top .en{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:1.3rem;line-height:1.15;margin-top:0}
 .st-top .zh{font-size:.78rem;font-weight:700;color:var(--ink-dim);margin-left:9px;white-space:nowrap}
 .d-date .wk{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:7px;font-size:.68rem;font-weight:700;color:var(--ink-dim)}
