@@ -363,6 +363,37 @@
   .dia:hover .sq span{transform:rotate(-225deg)}
   .dia p{font-family:'LXGW WenKai TC',cursive;font-size:1.12rem;color:var(--ink);max-width:220px}
 
+  /* English leads; Chinese is a small accent */
+  .nav-links a span{font-size:.66rem;font-weight:700;color:var(--ink-dim)}
+  .kicker i{font-size:.74rem;font-weight:700;color:var(--ink-dim)}
+  .t-band b{font-size:.74rem;font-weight:700;opacity:.8;margin-right:6px}
+  .t-pt{display:flex;flex-direction:column-reverse}
+  .t-pt .city{font-size:.78rem;font-weight:700;color:var(--ink-dim);margin-top:5px}
+  .t-pt .code{font-size:1.15rem;font-weight:500;color:var(--ink);margin-top:0}
+  .m-label{font-size:8.5px;font-weight:700;fill:var(--ink-dim)}
+  .m-en{font-size:9.5px;font-weight:500;fill:var(--ink)}
+  .st-top .en{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:1.3rem;line-height:1.15;margin-top:0}
+  .st-top .zh{font-size:.78rem;font-weight:700;color:var(--ink-dim);margin-left:9px;white-space:nowrap}
+  .d-date .wk{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:7px;font-size:.68rem;font-weight:700;color:var(--ink-dim)}
+  .d-date .wk small{font-size:.8rem;color:var(--seal);margin-left:0}
+  .d-sign{flex-direction:column-reverse}
+  .d-sign b{font-size:.66rem;font-weight:700;color:var(--ink-dim)}
+  .d-sign span{font-size:.78rem;font-weight:500;color:var(--ink);letter-spacing:.1em}
+  .day.xmas .d-sign b{color:#f3c7a8} .day.xmas .d-sign span{color:var(--gold)}
+  .day.xmas .d-date .wk{color:#f3c7a8}
+  .tag .kind b{font-size:.68rem;font-weight:700;color:var(--ink-dim)}
+  .r-head .zh{font-size:.82rem;color:#777} .r-head .per{font-size:.95rem;font-weight:700;color:#777}
+  .r-tier{display:flex;flex-direction:row-reverse;justify-content:center;align-items:baseline;gap:8px}
+  .r-tier b{font-size:.74rem;font-weight:700;color:#777;margin-right:0}
+  .r-tier span{font-size:.92rem;font-weight:700;color:var(--seal)}
+  .menu .it{display:flex;flex-direction:column-reverse}
+  .menu .it b{font-size:.72rem;font-weight:700;color:var(--ink-dim)}
+  .menu .it span{font-size:.98rem;font-weight:600;color:var(--ink)}
+  .ribbon-track span{flex-direction:row-reverse;font-size:.76rem;font-weight:700;color:var(--ink-dim)}
+  .ribbon-track span small{font-size:.9rem;color:var(--ink)}
+  .menu-board h4{flex-direction:row-reverse;justify-content:flex-end;font-size:.85rem;font-weight:700;color:var(--ink-dim)}
+  .menu-board h4 small{font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:1.3rem;letter-spacing:.01em;color:var(--seal);text-transform:none}
+
   /* ───── FOOTER ───── */
   footer{background:var(--ink);color:#cfc6b6;padding:90px 0 50px;text-align:center;position:relative}
   .seal-4{display:inline-grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;width:148px;height:148px;background:var(--seal);color:var(--card);font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.1rem;line-height:1;border-radius:8px;padding:10px;box-shadow:inset 0 0 0 5px var(--seal),inset 0 0 0 8px var(--card);transform:rotate(-4deg)}
@@ -586,13 +617,13 @@
       </div>
 
       <div class="stations">
-        <div class="station reveal"><div class="st-top"><div><div class="zh">台北</div><div class="en">Taipei</div><div class="what">Social hostel · Saturday night · lanterns &amp; Jiufen</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← 桃園機場 TPE</span><span>19 – 21 Dec</span><span>台中 →</span></div></div>
-        <div class="station reveal"><div class="st-top"><div><div class="zh">台中</div><div class="en">Taichung</div><div class="what">OKU Hotel · Fengjia Night Market · Vender</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← 台北</span><span>21 – 22 Dec</span><span>日月潭 →</span></div></div>
-        <div class="station reveal"><div class="st-top"><div><div class="zh">日月潭</div><div class="en">Sun Moon Lake</div><div class="what">Meet Sun Moon Lake · ropeway · theme-park rides</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← 台中</span><span>22 – 23 Dec</span><span>嘉義 →</span></div></div>
-        <div class="station reveal"><div class="st-top"><div><div class="zh">嘉義</div><div class="en">Chiayi</div><div class="what">Holiday Inn Express · turkey rice · Christmas Eve on Alishan</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← 日月潭</span><span>23 – 25 Dec</span><span>台南 →</span></div></div>
-        <div class="station hot reveal"><div class="st-top"><div><div class="zh">台南</div><div class="en">Tainan · Christmas</div><div class="what">Hotel Initial · Christmas Day · mangrove raft · TCRC</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← 嘉義</span><span>25 – 27 Dec</span><span>高雄 →</span></div></div>
-        <div class="station reveal"><div class="st-top"><div><div class="zh">高雄</div><div class="en">Kaohsiung</div><div class="what">Fullon Poshtel · Xiaoliuqiu's turtles · Liuhe Night Market</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← 台南</span><span>27 – 28 Dec</span><span>台北 →</span></div></div>
-        <div class="station reveal"><div class="st-top"><div><div class="zh">台北</div><div class="en">Taipei · the finale</div><div class="what">Lane 160 crawl · Skyline 460 · Elephant Mountain</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← 高雄</span><span>28 – 30 Dec</span><span>桃園機場 →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Taipei<span class="zh">台北</span></div><div class="what">Social hostel · Saturday night · lanterns &amp; Jiufen</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← Airport TPE</span><span>19 – 21 Dec</span><span>Taichung →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Taichung<span class="zh">台中</span></div><div class="what">OKU Hotel · Fengjia Night Market · Vender</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← Taipei</span><span>21 – 22 Dec</span><span>Sun Moon Lake →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Sun Moon Lake<span class="zh">日月潭</span></div><div class="what">Meet Sun Moon Lake · ropeway · theme-park rides</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← Taichung</span><span>22 – 23 Dec</span><span>Chiayi →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Chiayi<span class="zh">嘉義</span></div><div class="what">Holiday Inn Express · turkey rice · Christmas Eve on Alishan</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← Sun Moon Lake</span><span>23 – 25 Dec</span><span>Tainan →</span></div></div>
+        <div class="station hot reveal"><div class="st-top"><div><div class="en">Tainan · Christmas<span class="zh">台南</span></div><div class="what">Hotel Initial · Christmas Day · mangrove raft · TCRC</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← Chiayi</span><span>25 – 27 Dec</span><span>Kaohsiung →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Kaohsiung<span class="zh">高雄</span></div><div class="what">Fullon Poshtel · Xiaoliuqiu's turtles · Liuhe Night Market</div></div><div class="st-n"><b>1</b><span>night</span></div></div><div class="st-bar"><span>← Tainan</span><span>27 – 28 Dec</span><span>Taipei →</span></div></div>
+        <div class="station reveal"><div class="st-top"><div><div class="en">Taipei · the finale<span class="zh">台北</span></div><div class="what">Lane 160 crawl · Skyline 460 · Elephant Mountain</div></div><div class="st-n"><b>2</b><span>nights</span></div></div><div class="st-bar"><span>← Kaohsiung</span><span>28 – 30 Dec</span><span>Airport TPE →</span></div></div>
       </div>
     </div>
   </div>
