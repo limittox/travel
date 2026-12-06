@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flights &amp; stays · Taiwan Stamp Rally</title>
+<meta name="description" content="Booked flights and hotels. Taiwan, 19–30 Dec 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="sub">
+
+<!-- Shared SVG defs: rubber-stamp ink texture, Hakka floral cloth, map waves -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="4" xChannelSelector="R" yChannelSelector="G" result="w"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.1 0 0 0 1.75" result="mask"/>
+      <feComposite in="w" in2="mask" operator="in"/>
+    </filter>
+    <g id="peony">
+      <ellipse cx="-24" cy="16" rx="19" ry="8" fill="#2a8a5a" transform="rotate(-32 -24 16)"/>
+      <ellipse cx="22" cy="22" rx="17" ry="7" fill="#1d6b45" transform="rotate(28 22 22)"/>
+      <ellipse cx="4" cy="-27" rx="13" ry="6" fill="#2a8a5a" transform="rotate(-75 4 -27)"/>
+      <g fill="#f48aa6"><circle cx="13" cy="0" r="12"/><circle cx="6.5" cy="11.3" r="12"/><circle cx="-6.5" cy="11.3" r="12"/><circle cx="-13" cy="0" r="12"/><circle cx="-6.5" cy="-11.3" r="12"/><circle cx="6.5" cy="-11.3" r="12"/></g>
+      <g fill="#fbc9d6"><circle cx="6" cy="0" r="7.5"/><circle cx="-3" cy="5.2" r="7.5"/><circle cx="-3" cy="-5.2" r="7.5"/></g>
+      <circle r="4.5" fill="#fff3b0"/>
+      <g fill="#c4122f"><circle cx="-1.5" cy="-1" r="1"/><circle cx="1.6" cy="1.2" r="1"/><circle cx="1.4" cy="-1.8" r="1"/></g>
+    </g>
+    <g id="bloom">
+      <ellipse cx="-16" cy="10" rx="12" ry="5" fill="#2a8a5a" transform="rotate(-25 -16 10)"/>
+      <g fill="#fffaf0"><circle cx="0" cy="-8" r="7"/><circle cx="7.6" cy="-2.5" r="7"/><circle cx="4.7" cy="6.5" r="7"/><circle cx="-4.7" cy="6.5" r="7"/><circle cx="-7.6" cy="-2.5" r="7"/></g>
+      <circle r="4" fill="#f4c430"/>
+    </g>
+    <pattern id="hakka" width="150" height="120" patternUnits="userSpaceOnUse">
+      <rect width="150" height="120" fill="#c4122f"/>
+      <use href="#peony" x="38" y="34"/>
+      <use href="#peony" transform="translate(113 94) rotate(20)"/>
+      <use href="#bloom" x="112" y="22"/>
+      <use href="#bloom" transform="translate(34 98) rotate(-15)"/>
+      <g fill="#fffaf0" opacity=".9"><circle cx="75" cy="60" r="2.2"/><circle cx="8" cy="66" r="1.8"/><circle cx="142" cy="56" r="1.8"/><circle cx="70" cy="8" r="1.6"/><circle cx="76" cy="113" r="1.6"/></g>
+    </pattern>
+    <pattern id="waves" width="30" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q7.5 3 15 8 T30 8" fill="none" stroke="rgba(45,79,158,.2)" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a class="brand" href="index.html"><span class="seal-mini">集</span><b>Taiwan Stamp Rally</b></a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="plan.html">Plan</a>
+    <a href="bookings.html" aria-current="page">Bookings</a>
+    <a href="nights.html">Nights</a>
+    <a href="guide.html">Guide</a>
+  </div>
+  <a class="back" href="../index.html">← Trips</a>
+</nav>
+
+<section id="flights">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-seal">航班</div>
+      <div>
+        <span class="sec-tag">getting there</span>
+        <h2 class="sec-title">Tickets booked</h2>
+        <p>Booked on 23 October 2026, both of you on one Qantas booking. Direct into <b>Taipei (Taoyuan, TPE)</b> overnight on the way out. Home through <b>Hong Kong</b> on the afternoon of the 30th, landing in Sydney on the morning of New Year's Eve.</p>
+      </div>
+    </div>
+
+    <div class="tickets">
+      <article class="ticket reveal">
+        <div class="t-main">
+          <div class="t-band"><span><b>澳洲航空</b>Qantas · China Airlines</span><span>已訂 Booked · 23 Oct 2026</span></div>
+          <div class="t-legs">
+            <div class="t-leg">
+              <div class="t-date">Fri 18 Dec → Sat 19 Dec · flown by China Airlines · A350-900</div>
+              <div class="t-pt"><div class="city">雪梨</div><div class="code">SYD <b>22:10</b> · T1</div></div>
+              <div class="t-mid">QF8729 · 9h 10m<div class="line"></div>direct</div>
+              <div class="t-pt r"><div class="city">桃園</div><div class="code">TPE <b>04:20⁺¹</b> · T2</div></div>
+            </div>
+            <div class="t-leg">
+              <div class="t-date">Wed 30 Dec · China Airlines · A321neo</div>
+              <div class="t-pt"><div class="city">桃園</div><div class="code">TPE <b>14:30</b> · T2</div></div>
+              <div class="t-mid">CI915 · 2h 05m<div class="line"></div>direct</div>
+              <div class="t-pt r"><div class="city">香港</div><div class="code">HKG <b>16:35</b> · T1</div></div>
+            </div>
+            <div class="t-leg">
+              <div class="t-date">Wed 30 Dec → Thu 31 Dec · 2h 50m in Hong Kong · Qantas · A330</div>
+              <div class="t-pt"><div class="city">香港</div><div class="code">HKG <b>19:25</b> · T1</div></div>
+              <div class="t-mid">QF128 · 9h 30m<div class="line"></div>direct</div>
+              <div class="t-pt r"><div class="city">雪梨</div><div class="code">SYD <b>07:55⁺¹</b> · T1</div></div>
+            </div>
+          </div>
+          <p class="t-note">The flight out is <b>Economy Flex</b>. The flights home are <b>Economy Saver</b>, which is stricter about changes and refunds. Both legs home are on the same booking, so your bags should go straight through to Sydney. Ask at check-in to be sure.</p>
+        </div>
+        <div class="t-stub">
+          <span class="stamp wait" style="--r:12deg" data-zh="已訂" data-en="BOOKED" data-sub="★ ★ ★" data-date="2026.10.23" data-shape="circle" data-color="seal"></span>
+          <div class="lbl">Status</div>
+          <div class="opt">OK</div>
+          <div class="price">A$2,555.50</div>
+          <div class="lbl">each · A$5,111 for two</div>
+        </div>
+      </article>
+    </div>
+
+    <p class="flt-foot reveal"><b>Check-in:</b> the flight out is a Qantas codeshare flown by China Airlines, so use the China Airlines counters at Sydney T1. Coming home, check in with China Airlines at Taoyuan Terminal 2. <b>Bags:</b> Flex and Saver fares can come with different allowances, so check both directions under Manage Booking before you pack.</p>
+  </div>
+</section>
+
+<section id="stays" class="stays">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-seal">住宿</div>
+      <div>
+        <span class="sec-tag">where we sleep</span>
+        <h2 class="sec-title">Bag tags</h2>
+        <p>Eleven nights, all twin-share, plus the night of the 18th at Meander so your room is ready when you land. <b>Nine are booked</b>: the first two in Taipei, then Taichung, Sun Moon Lake, Chiayi, Tainan and Kaohsiung. Still to book: <b>the last two nights in Taipei</b> (28–30 Dec).</p>
+      </div>
+    </div>
+    <div class="tags">
+      <div class="tag hostel reveal"><span class="band"></span>
+        <div class="kind"><b>青旅</b>Social hostel</div>
+        <div class="nights">5<span>nights</span></div>
+        <div class="place">Meander Taipei<small>Ximending · 18 – 21 &amp; 28 – 30 Dec</small></div>
+        <div class="booked">已訂 Booked · 18 – 21 Dec</div>
+        <div class="vibe">The top-rated social hostel in Taipei (9.7 on Hostelworld), with a big common room and regular events. <b>Private twin with its own bathroom from NT$1,800</b> a night. That room has no window, but for these nights you won't care. <b>28 – 30 Dec isn't booked yet.</b> It's one MRT stop from Taipei Main, where the Airport MRT starts.
+          <br><a class="stay-link" href="https://www.staymeander.com/meandertaipei/en/private-room-2/" target="_blank" rel="noopener">Rooms →</a></div>
+      </div>
+      <div class="tag reveal"><span class="band"></span>
+        <div class="kind"><b>飯店</b>Hotel</div>
+        <div class="nights">1<span>night</span></div>
+        <div class="place">OKU Hotel<small>Taichung · 21 – 22 Dec</small></div>
+        <div class="booked">已訂 Booked · A$193 · non-refundable</div>
+        <div class="vibe">A new boutique hotel in the former Sakurada department store, at 357 Chenggong Road in the Central District. Zhonghua Road Night Market is a couple of minutes' walk away, and Taichung train station is about 1.5 km. Vender is a short taxi ride.</div>
+      </div>
+      <div class="tag treat reveal"><span class="band"></span>
+        <div class="kind"><b>湖畔</b>By the lake</div>
+        <div class="nights">1<span>night</span></div>
+        <div class="place">Meet Sun Moon Lake<small>觀日品月 · Ita Thao · 22 – 23 Dec</small></div>
+        <div class="booked">已訂 Booked · A$241 · free cancellation</div>
+        <div class="vibe">On the Ita Thao side of the lake at 285 Zhongzheng Road, about two minutes' walk from Ita Thao Pier and a lakeside walk from the ropeway. The bus from Taichung stops at Shuishe, so take the boat or the round-the-lake bus across.</div>
+      </div>
+      <div class="tag reveal"><span class="band"></span>
+        <div class="kind"><b>飯店</b>Hotel</div>
+        <div class="nights">2<span>nights</span></div>
+        <div class="place">Holiday Inn Express Chiayi<small>By the train station · 23 – 25 Dec</small></div>
+        <div class="booked">已訂 Booked · A$347 · non-refundable</div>
+        <div class="vibe">At 69 Zhongxing Road, about five minutes' walk from the back of Chiayi train station and seven from the Alishan Forest Railway station. Bus 7322 to Alishan leaves from the front of the station, about ten minutes on foot.</div>
+      </div>
+      <div class="tag treat reveal"><span class="band"></span>
+        <div class="kind"><b>聖誕</b>Christmas base</div>
+        <div class="nights">2<span>nights</span></div>
+        <div class="place">Hotel Initial-Tainan<small>旅幸福 · West Central District · 25 – 27 Dec</small></div>
+        <div class="booked">已訂 Booked · A$632 · free cancellation</div>
+        <div class="vibe">At 142 Kangle Street in the old town, a five-minute walk from Shennong Street and the Guohua Street food stalls. Tainan train station is about 2 km away, so take a taxi with your bags.</div>
+      </div>
+      <div class="tag reveal"><span class="band"></span>
+        <div class="kind"><b>飯店</b>Hotel</div>
+        <div class="nights">1<span>night</span></div>
+        <div class="place">Fullon Poshtel Kaohsiung<small>Cianjin · 27 – 28 Dec</small></div>
+        <div class="booked">已訂 Booked · A$225 · free cancellation</div>
+        <div class="vibe">At 3 Yongheng Street, two minutes from Cianjin (City Council) station on the orange MRT line and about ten minutes' walk from Liuhe Night Market. For the high-speed train, change to the red line at Formosa Boulevard and ride to Zuoying.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <!-- seal reads right column first, top to bottom: 一路 / 順風 -->
+    <div class="seal-4" aria-label="一路順風 — bon voyage"><span>順</span><span>一</span><span>風</span><span>路</span></div>
+    <div class="big">Send it, <em>Taiwan</em></div>
+    <div class="hand">一路順風 · two mates · one island · zero sleep</div>
+    <div class="meta">19 – 30 Dec 2026 · Taipei → Taichung → Sun Moon Lake → Chiayi → Alishan → Tainan → Kaohsiung → Taipei</div>
+    <p class="credits">Photos via Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Taipei_night_skyline_from_Elephant_Mountain_May_2025_2.jpg" target="_blank" rel="noopener">Taipei skyline</a> — 4300streetcar (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg" target="_blank" rel="noopener">Shifen</a> — xiquinhosilva (CC BY 2.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg" target="_blank" rel="noopener">Jiufen</a> — Sunkenbean (CC BY-SA 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_(Xiaoliuqiu).jpg" target="_blank" rel="noopener">Vase Rock</a> — Jun Jie Yam (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake,_Taiwan_20230202.jpg" target="_blank" rel="noopener">Sun Moon Lake</a> — Ken Marshall (CC BY 2.0).
+      Map outline: Natural Earth (public domain).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

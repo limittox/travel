@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day by day · Taiwan Stamp Rally</title>
+<meta name="description" content="The day-by-day plan. Taiwan, 19–30 Dec 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="sub">
+
+<!-- Shared SVG defs: rubber-stamp ink texture, Hakka floral cloth, map waves -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="4" xChannelSelector="R" yChannelSelector="G" result="w"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.1 0 0 0 1.75" result="mask"/>
+      <feComposite in="w" in2="mask" operator="in"/>
+    </filter>
+    <g id="peony">
+      <ellipse cx="-24" cy="16" rx="19" ry="8" fill="#2a8a5a" transform="rotate(-32 -24 16)"/>
+      <ellipse cx="22" cy="22" rx="17" ry="7" fill="#1d6b45" transform="rotate(28 22 22)"/>
+      <ellipse cx="4" cy="-27" rx="13" ry="6" fill="#2a8a5a" transform="rotate(-75 4 -27)"/>
+      <g fill="#f48aa6"><circle cx="13" cy="0" r="12"/><circle cx="6.5" cy="11.3" r="12"/><circle cx="-6.5" cy="11.3" r="12"/><circle cx="-13" cy="0" r="12"/><circle cx="-6.5" cy="-11.3" r="12"/><circle cx="6.5" cy="-11.3" r="12"/></g>
+      <g fill="#fbc9d6"><circle cx="6" cy="0" r="7.5"/><circle cx="-3" cy="5.2" r="7.5"/><circle cx="-3" cy="-5.2" r="7.5"/></g>
+      <circle r="4.5" fill="#fff3b0"/>
+      <g fill="#c4122f"><circle cx="-1.5" cy="-1" r="1"/><circle cx="1.6" cy="1.2" r="1"/><circle cx="1.4" cy="-1.8" r="1"/></g>
+    </g>
+    <g id="bloom">
+      <ellipse cx="-16" cy="10" rx="12" ry="5" fill="#2a8a5a" transform="rotate(-25 -16 10)"/>
+      <g fill="#fffaf0"><circle cx="0" cy="-8" r="7"/><circle cx="7.6" cy="-2.5" r="7"/><circle cx="4.7" cy="6.5" r="7"/><circle cx="-4.7" cy="6.5" r="7"/><circle cx="-7.6" cy="-2.5" r="7"/></g>
+      <circle r="4" fill="#f4c430"/>
+    </g>
+    <pattern id="hakka" width="150" height="120" patternUnits="userSpaceOnUse">
+      <rect width="150" height="120" fill="#c4122f"/>
+      <use href="#peony" x="38" y="34"/>
+      <use href="#peony" transform="translate(113 94) rotate(20)"/>
+      <use href="#bloom" x="112" y="22"/>
+      <use href="#bloom" transform="translate(34 98) rotate(-15)"/>
+      <g fill="#fffaf0" opacity=".9"><circle cx="75" cy="60" r="2.2"/><circle cx="8" cy="66" r="1.8"/><circle cx="142" cy="56" r="1.8"/><circle cx="70" cy="8" r="1.6"/><circle cx="76" cy="113" r="1.6"/></g>
+    </pattern>
+    <pattern id="waves" width="30" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q7.5 3 15 8 T30 8" fill="none" stroke="rgba(45,79,158,.2)" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a class="brand" href="index.html"><span class="seal-mini">集</span><b>Taiwan Stamp Rally</b></a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="plan.html" aria-current="page">Plan</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="nights.html">Nights</a>
+    <a href="guide.html">Guide</a>
+  </div>
+  <a class="back" href="../index.html">← Trips</a>
+</nav>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-seal">行程</div>
+      <div>
+        <span class="sec-tag">one stamp a day</span>
+        <h2 class="sec-title">Twelve days, day by day</h2>
+        <p>Each day gets stamped as you scroll to it. It's built around the booked flights: <b>land at 04:20 on the 19th, take off at 14:30 on the 30th</b>.</p>
+      </div>
+    </div>
+
+    <div class="jump" aria-label="Jump to a day"><a href="#d19"><b>19</b>Sat</a><a href="#d20"><b>20</b>Sun</a><a href="#d21"><b>21</b>Mon</a><a href="#d22"><b>22</b>Tue</a><a href="#d23"><b>23</b>Wed</a><a href="#d24"><b>24</b>Thu</a><a href="#d25" class="x"><b>25</b>Fri</a><a href="#d26"><b>26</b>Sat</a><a href="#d27"><b>27</b>Sun</a><a href="#d28"><b>28</b>Mon</a><a href="#d29"><b>29</b>Tue</a><a href="#d30"><b>30</b>Wed</a></div>
+    <div class="days">
+
+      <article class="day" id="d19">
+        <div class="d-date"><span class="wk">週六<small>SAT</small></span><span class="num">19</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>台北</b><span>Taipei</span></div>
+          <h3>Land, Soak, Go Out</h3>
+          <p>Land at 04:20 and take the Airport MRT into Taipei Main (about 40 minutes), then go to Meander in Ximending. Your room is <b>booked from the night of the 18th</b>, so you can go straight to bed. Tell Meander you'll arrive around 7am so they don't mark you as a no-show. Sleep until lunch.</p>
+          <p>Afternoon: a private hot-spring room at <b>Spring City Resort</b> in Beitou (NT$1,200 for two, 60 minutes) to recover from the overnight flight. The private rooms are open 24 hours, so it doesn't matter how late you sleep. You can't book ahead: sign up at the desk and expect a wait on a Saturday. A free shuttle runs from the MRT station.</p>
+          <p>Evening: Ximending street food, meet people in the hostel common room, then <b>Saturday night in Xinyi at WAVE or AI Club</b>.</p>
+          <div class="todo"><span>Land 04:20</span><span>Airport MRT</span><span>Sleep till lunch</span><span>Spring City Resort</span><span>Ximending</span><span class="hot">WAVE / AI Club</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-10deg" data-zh="台北" data-en="TAIPEI" data-sub="HOT SPRINGS" data-date="2026.12.19" data-shape="circle" data-color="seal"></span>
+      </article>
+
+      <article class="day" id="d20">
+        <div class="d-date"><span class="wk">週日<small>SUN</small></span><span class="num">20</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>野柳 · 十分 · 九份</b><span>Yehliu · Shifen · Jiufen</span></div>
+          <h3>Rocks, Lanterns &amp; Jiufen</h3>
+          <p>Late start, then a bus tour of the north-east coast: Klook's <b>Yehliu &amp; Shifen &amp; Night Jiufen</b> route (about A$35 each). Meet at <b>11:15 at Taipei Main Station, East Gate 3</b>, by the Family Mart, one MRT stop from Meander. Look for the guide in a yellow uniform. The bus leaves at 11:30, and latecomers get no refund.</p>
+          <p>First <b>Yehliu Geopark</b> and its Queen's Head rock (1h 10m, entry about NT$120). Then <b>Shifen Waterfall</b> (50 min) and <b>Shifen Old Street</b> (1 hour), where you write your wishes on a <b>sky lantern</b> (NT$200–350, cash) and launch it from the railway track. Last is <b>Jiufen</b> after dark (2 hours), when the red lanterns are lit. On a Sunday you take a shuttle up to Jiufen (NT$15 each way).</p>
+          <p>Back at Taipei Main at 20:30. Raohe Night Market is there if you still have the energy.</p>
+          <div class="photos">
+            <figure class="snap"><span class="tape mint"></span><img src="assets/shifen.webp" alt="Sky lanterns over the railway track at Shifen Old Street" loading="lazy"><figcaption>sky lanterns over the tracks</figcaption></figure>
+            <figure class="snap"><span class="tape pink"></span><img src="assets/jiufen.webp" alt="Jiufen old street lit by red lanterns at night" loading="lazy"><figcaption>Jiufen after dark</figcaption></figure>
+          </div>
+          <div class="todo"><span>Meet 11:15, East Gate 3</span><span>Yehliu Geopark</span><span>Shifen Waterfall</span><span class="hot">Sky lantern</span><span class="hot">Jiufen after dark</span><span>Back 20:30</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:7deg" data-zh="九份" data-en="JIUFEN" data-sub="SKY LANTERNS" data-date="2026.12.20" data-shape="square" data-color="blue"></span>
+      </article>
+
+      <article class="day" id="d21">
+        <div class="d-date"><span class="wk">週一<small>MON</small></span><span class="num">21</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>萬里 → 台中</b><span>Wanli → Taichung</span></div>
+          <h3>Paraglide, Then Vender</h3>
+          <p>Morning: <b>tandem paragliding at Wanli</b> on the north coast, under an hour from Taipei, flying over Green Bay. Walk-in flights have been about NT$2,000, or about US$170 booked online with transfers and video. Winter winds cancel some days. If it's blown out, sleep in and take an earlier train.</p>
+          <p>Afternoon: the high-speed train to <b>Taichung</b> (about 1 hour), then bus 159 from the HSR station into town. Check in at <b>OKU Hotel</b>, a new hotel in a former department store in the Central District.</p>
+          <p>Night: <b>Fengjia Night Market</b>, then <b>Vender</b>, #14 on Asia's 50 Best Bars and the best bar in Taiwan. You open its vending-machine door with a coin. It's a short taxi from the hotel. Book a table.</p>
+          <div class="todo"><span class="hot">Wanli paragliding</span><span>HSR → Taichung</span><span>OKU Hotel</span><span>Fengjia Night Market</span><span class="hot">Vender</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:9deg" data-zh="台中" data-en="TAICHUNG" data-sub="BEST BAR IN TW" data-date="2026.12.21" data-shape="octagon" data-color="seal"></span>
+      </article>
+
+      <article class="day" id="d22">
+        <div class="d-date"><span class="wk">週二<small>TUE</small></span><span class="num">22</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>台中 → 日月潭</b><span>Taichung → Sun Moon Lake</span></div>
+          <h3>Lake Day</h3>
+          <p>Bus from Taichung to <b>Sun Moon Lake</b> (about 1.5–2 hours), arriving at Shuishe. Take the boat across to <b>Ita Thao</b>, where your hotel is: <b>Meet Sun Moon Lake</b>, about two minutes' walk from Ita Thao Pier.</p>
+          <p>Afternoon: the <b>ropeway</b>, a lakeside walk from Ita Thao, over the hills to the Formosan Aboriginal Culture Village. Your ticket covers the ropeway and the theme-park rides. Then sunset on the water and dinner on Ita Thao's food street.</p>
+          <div class="photos"><figure class="snap"><span class="tape pink"></span><img src="assets/sunmoon.webp" alt="Sun Moon Lake surrounded by mountains" loading="lazy"><figcaption>Sun Moon Lake</figcaption></figure></div>
+          <div class="todo"><span>Bus → Sun Moon Lake</span><span>Boat to Ita Thao</span><span>Ropeway</span><span class="hot">Theme-park rides</span><span>Lake sunset</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-7deg" data-zh="日月潭" data-en="SUN MOON LAKE" data-sub="ROPEWAY" data-date="2026.12.22" data-shape="oval" data-color="blue"></span>
+      </article>
+
+      <article class="day" id="d23">
+        <div class="d-date"><span class="wk">週三<small>WED</small></span><span class="num">23</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>日月潭 → 嘉義</b><span>Sun Moon Lake → Chiayi</span></div>
+          <h3>Lake Morning, Turkey Rice Night</h3>
+          <p>Morning: rent bikes for the lakeside cycle path, or take a boat across the lake. Then the bus back to Taichung HSR, the high-speed train to <b>Chiayi</b> and the shuttle bus into town. Allow about 3.5 hours door to door. Check in at <b>Holiday Inn Express Chiayi</b>, about five minutes' walk from the back of Chiayi train station.</p>
+          <p>Dinner is Chiayi's famous dish, <b>turkey rice</b> (火雞肉飯), at <b>Wenhua Road Night Market</b>, open every night. Then an early night, because tomorrow's bus leaves at 06:05.</p>
+          <div class="todo"><span>Lake cycle</span><span>HSR → Chiayi</span><span class="hot">Turkey rice</span><span>Wenhua Road Night Market</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-10deg" data-zh="嘉義" data-en="CHIAYI" data-sub="TURKEY RICE" data-date="2026.12.23" data-shape="square" data-color="green"></span>
+      </article>
+
+      <article class="day" id="d24">
+        <div class="d-date"><span class="wk">週四<small>THU</small></span><span class="num">24</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>阿里山 · 平安夜</b><span>Alishan · Christmas Eve</span></div>
+          <h3>Christmas Eve in the Clouds</h3>
+          <p>Take <b>bus 7322</b> from the front of Chiayi train station at 06:05 (or 07:10), about 2.5 hours up a very winding road, so take motion sickness tablets. Entry to the forest park is NT$300, or NT$150 if you show your bus ticket. Walk the loop through the giant cypress forest: the Sister Ponds, the Giant Tree Boardwalk and the old sacred trees. It's near freezing up there in the morning, so bring a proper jacket.</p>
+          <p>Come down on the <b>Alishan Forest Railway</b> at 11:50, reaching Chiayi at 15:45. Seats sell out, so book online. Or stay longer on the trails and take a bus down (the last one leaves at 17:10). It's an ordinary Thursday, so it should be quieter than the long weekend. Christmas Eve dinner back in Chiayi: more turkey rice, the closest Taiwan gets to a Christmas turkey.</p>
+          <div class="todo"><span class="hot">Bus 7322 06:05</span><span>Cypress forest walk</span><span class="hot">Forest railway 11:50</span><span>Christmas Eve turkey rice</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:10deg" data-zh="阿里山" data-en="ALISHAN" data-sub="2,216 METRES" data-date="2026.12.24" data-shape="circle" data-color="purple"></span>
+      </article>
+
+      <article class="day xmas" id="d25">
+        <div class="d-date"><span class="wk">週五<small>FRI</small></span><span class="num">25</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>台南 · 聖誕節</b><span>Tainan · Christmas Day</span></div>
+          <h3>Christmas in Tainan</h3>
+          <p>Sleep in, then check out and take the regular train from Chiayi to <b>Tainan</b> (about an hour). Drop your bags in the West Central District and wander the old town's lanes.</p>
+          <p>Night: <b>Christmas dinner</b> somewhere good. It's a public holiday and a Friday, so book ahead. Or graze at Dadong Night Market, which opens on Fridays. Then <b>Shennong Street</b> after dark, when the old shophouses light up and the small bars open.</p>
+          <div class="todo"><span>Train → Tainan</span><span>Old town wander</span><span class="hot">Christmas dinner</span><span class="hot">Shennong Street bars</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-9deg" data-zh="台南" data-en="MERRY CHRISTMAS" data-sub="TAINAN" data-date="2026.12.25" data-shape="burst" data-color="gold"></span>
+        <div class="fu" aria-hidden="true"><span>福</span></div>
+      </article>
+
+      <article class="day" id="d26">
+        <div class="d-date"><span class="wk">週六<small>SAT</small></span><span class="num">26</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>台南</b><span>Tainan</span></div>
+          <h3>Tainan Saturday</h3>
+          <p>Tainan is Taiwan's food capital, so start with <b>beef soup</b> for breakfast (a Tainan thing, made with beef that arrives fresh overnight). Then out to <b>Anping</b> for the old streets, and a bamboo raft through the <b>Sicao Green Tunnel</b>, a mangrove channel (NT$200, about 30 minutes, open 08:00–16:00).</p>
+          <p>Night: <b>Garden Night Market</b> (open Thursday, Saturday and Sunday), then <b>Bar TCRC</b>, a former Asia's 50 Best bar with tea-infused cocktails and 300+ whiskies. It's open Monday to Saturday from 20:00. Walk-ins usually miss out and bookings reportedly open at the start of each month, so book now. They posted a notice about closures and hour changes in November, so check it.</p>
+          <div class="todo"><span class="hot">Beef soup breakfast</span><span>Anping</span><span>Sicao mangrove raft</span><span>Garden Night Market</span><span class="hot">TCRC</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:8deg" data-zh="台南" data-en="TAINAN" data-sub="SATURDAY NIGHT" data-date="2026.12.26" data-shape="circle" data-color="seal"></span>
+      </article>
+
+      <article class="day" id="d27">
+        <div class="d-date"><span class="wk">週日<small>SUN</small></span><span class="num">27</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>小琉球 · 高雄</b><span>Xiaoliuqiu · Kaohsiung</span></div>
+          <h3>Swim With Turtles</h3>
+          <p>Early train from Tainan to <b>Kaohsiung</b> (about 40 minutes) and drop your bags at <b>Fullon Poshtel</b>. Then a bus or taxi to Donggang (about an hour) for the 25-minute ferry to <b>Xiaoliuqiu</b> (NT$250 one way or NT$450 return, cheaper online).</p>
+          <p>Rent <b>electric scooters</b> (one rider each, no licence needed) and lap the coral island. Snorkel with <b>green turtles</b> straight off the shore. The water is 22–26°C, so hire a wetsuit. Turtles are likely but not guaranteed. In winter, <b>the last boats back leave around 17:15</b>, so don't miss it. Back in Kaohsiung, dinner is <b>Liuhe Night Market</b>, open every night and about ten minutes' walk from the hotel.</p>
+          <div class="photos"><figure class="snap"><span class="tape"></span><img src="assets/liuqiu.webp" alt="Vase Rock on Xiaoliuqiu island" loading="lazy"><figcaption>Vase Rock, Xiaoliuqiu</figcaption></figure></div>
+          <div class="todo"><span>Train → Kaohsiung</span><span>Ferry from Donggang</span><span class="hot">Turtle snorkel</span><span>E-scooters</span><span>Last boat ~17:15</span><span>Liuhe Night Market</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:7deg" data-zh="小琉球" data-en="XIAOLIUQIU" data-sub="TURTLES" data-date="2026.12.27" data-shape="circle" data-color="blue"></span>
+      </article>
+
+      <article class="day" id="d28">
+        <div class="d-date"><span class="wk">週一<small>MON</small></span><span class="num">28</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>高雄 → 台北</b><span>Kaohsiung → Taipei</span></div>
+          <h3>Back to Taipei</h3>
+          <p>Slow morning. On the way to the train, stop at <b>Lotus Pond</b>, next to Zuoying station, for the Dragon and Tiger Pagodas (reopened after a long restoration). Then the high-speed train from Zuoying to Taipei (about 1.5–2 hours) and check back in at Meander.</p>
+          <p>Night: a Monday crawl along Lane 160 of Dunhua South Road. Start at <b>Bar Mood</b> (#82 in Asia, open from 18:00), then <b>To Infinity &amp; Beyond</b> on the same lane (#35 in Asia, open from 20:00). Both open on Mondays, and a weeknight is your best chance of a seat.</p>
+          <div class="todo"><span>Lotus Pond</span><span>HSR → Taipei</span><span>Bar Mood</span><span class="hot">To Infinity &amp; Beyond</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-6deg" data-zh="高雄" data-en="KAOHSIUNG" data-sub="LOTUS POND" data-date="2026.12.28" data-shape="oval" data-color="green"></span>
+      </article>
+
+      <article class="day" id="d29">
+        <div class="d-date"><span class="wk">週二<small>TUE</small></span><span class="num">29</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>台北</b><span>Taipei</span></div>
+          <h3>The Grand Finale</h3>
+          <p>The last full day. <b>Skyline 460</b>: a harnessed walk around the outside of Taipei 101, 460 metres up. It's NT$3,000 each and about 50 minutes, with sessions at 14:00 or 15:00. Check in 30 minutes early with photo ID. Book ahead, and wear trousers and flat shoes. It's cancelled in bad weather.</p>
+          <p>Then the stairs up <b>Elephant Mountain</b> for sunset over Taipei 101 (the photo at the top of this page), dinner in Xinyi and a farewell drink on the 48th floor at <b>CÉ LA VI</b>, which opens at 21:00 on Tuesdays. Don't go too late, because tomorrow's flight is at 14:30.</p>
+          <div class="todo"><span>Last shopping</span><span class="hot">Skyline 460</span><span>Elephant Mountain sunset</span><span class="hot">CÉ LA VI from 21:00</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:-11deg" data-zh="台北101" data-en="TAIPEI 101" data-sub="460 METRES" data-date="2026.12.29" data-shape="square" data-color="ink"></span>
+      </article>
+
+      <article class="day" id="d30">
+        <div class="d-date"><span class="wk">週三<small>WED</small></span><span class="num">30</span><span class="mo"><i>十二月</i>Dec</span></div>
+        <div>
+          <div class="d-sign"><b>桃園 → 香港 → 雪梨</b><span>TPE → HKG → SYD</span></div>
+          <h3>Home via Hong Kong</h3>
+          <p>Have one last Taiwanese breakfast, then take the express Airport MRT from Taipei Main by about 11:00 (about 40 minutes to Terminal 2). Check in with China Airlines by 12:00 for <b>CI915 at 14:30</b>.</p>
+          <p>You land in Hong Kong at 16:35 with 2h 50m before <b>QF128 at 19:25</b>, and both use Terminal 1. Land in Sydney at <b>07:55 on the 31st</b>. Have a nap, then it's New Year's Eve.</p>
+          <div class="todo"><span>Airport MRT by 11:00</span><span>CI915 14:30</span><span>HKG 2h 50m</span><span class="hot">Land SYD 07:55 · NYE</span></div>
+        </div>
+        <span class="stamp wait d-stamp" style="--r:6deg" data-zh="雪梨" data-en="SYDNEY" data-sub="RALLY COMPLETE" data-date="2026.12.30" data-shape="circle" data-color="ink"></span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <!-- seal reads right column first, top to bottom: 一路 / 順風 -->
+    <div class="seal-4" aria-label="一路順風 — bon voyage"><span>順</span><span>一</span><span>風</span><span>路</span></div>
+    <div class="big">Send it, <em>Taiwan</em></div>
+    <div class="hand">一路順風 · two mates · one island · zero sleep</div>
+    <div class="meta">19 – 30 Dec 2026 · Taipei → Taichung → Sun Moon Lake → Chiayi → Alishan → Tainan → Kaohsiung → Taipei</div>
+    <p class="credits">Photos via Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Taipei_night_skyline_from_Elephant_Mountain_May_2025_2.jpg" target="_blank" rel="noopener">Taipei skyline</a> — 4300streetcar (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg" target="_blank" rel="noopener">Shifen</a> — xiquinhosilva (CC BY 2.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg" target="_blank" rel="noopener">Jiufen</a> — Sunkenbean (CC BY-SA 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_(Xiaoliuqiu).jpg" target="_blank" rel="noopener">Vase Rock</a> — Jun Jie Yam (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake,_Taiwan_20230202.jpg" target="_blank" rel="noopener">Sun Moon Lake</a> — Ken Marshall (CC BY 2.0).
+      Map outline: Natural Earth (public domain).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bars &amp; clubs · Taiwan Stamp Rally</title>
+<meta name="description" content="Bars and clubs. Taiwan, 19–30 Dec 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="sub">
+
+<!-- Shared SVG defs: rubber-stamp ink texture, Hakka floral cloth, map waves -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="4" xChannelSelector="R" yChannelSelector="G" result="w"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.1 0 0 0 1.75" result="mask"/>
+      <feComposite in="w" in2="mask" operator="in"/>
+    </filter>
+    <g id="peony">
+      <ellipse cx="-24" cy="16" rx="19" ry="8" fill="#2a8a5a" transform="rotate(-32 -24 16)"/>
+      <ellipse cx="22" cy="22" rx="17" ry="7" fill="#1d6b45" transform="rotate(28 22 22)"/>
+      <ellipse cx="4" cy="-27" rx="13" ry="6" fill="#2a8a5a" transform="rotate(-75 4 -27)"/>
+      <g fill="#f48aa6"><circle cx="13" cy="0" r="12"/><circle cx="6.5" cy="11.3" r="12"/><circle cx="-6.5" cy="11.3" r="12"/><circle cx="-13" cy="0" r="12"/><circle cx="-6.5" cy="-11.3" r="12"/><circle cx="6.5" cy="-11.3" r="12"/></g>
+      <g fill="#fbc9d6"><circle cx="6" cy="0" r="7.5"/><circle cx="-3" cy="5.2" r="7.5"/><circle cx="-3" cy="-5.2" r="7.5"/></g>
+      <circle r="4.5" fill="#fff3b0"/>
+      <g fill="#c4122f"><circle cx="-1.5" cy="-1" r="1"/><circle cx="1.6" cy="1.2" r="1"/><circle cx="1.4" cy="-1.8" r="1"/></g>
+    </g>
+    <g id="bloom">
+      <ellipse cx="-16" cy="10" rx="12" ry="5" fill="#2a8a5a" transform="rotate(-25 -16 10)"/>
+      <g fill="#fffaf0"><circle cx="0" cy="-8" r="7"/><circle cx="7.6" cy="-2.5" r="7"/><circle cx="4.7" cy="6.5" r="7"/><circle cx="-4.7" cy="6.5" r="7"/><circle cx="-7.6" cy="-2.5" r="7"/></g>
+      <circle r="4" fill="#f4c430"/>
+    </g>
+    <pattern id="hakka" width="150" height="120" patternUnits="userSpaceOnUse">
+      <rect width="150" height="120" fill="#c4122f"/>
+      <use href="#peony" x="38" y="34"/>
+      <use href="#peony" transform="translate(113 94) rotate(20)"/>
+      <use href="#bloom" x="112" y="22"/>
+      <use href="#bloom" transform="translate(34 98) rotate(-15)"/>
+      <g fill="#fffaf0" opacity=".9"><circle cx="75" cy="60" r="2.2"/><circle cx="8" cy="66" r="1.8"/><circle cx="142" cy="56" r="1.8"/><circle cx="70" cy="8" r="1.6"/><circle cx="76" cy="113" r="1.6"/></g>
+    </pattern>
+    <pattern id="waves" width="30" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q7.5 3 15 8 T30 8" fill="none" stroke="rgba(45,79,158,.2)" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a class="brand" href="index.html"><span class="seal-mini">集</span><b>Taiwan Stamp Rally</b></a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a href="plan.html">Plan</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="nights.html" aria-current="page">Nights</a>
+    <a href="guide.html">Guide</a>
+  </div>
+  <a class="back" href="../index.html">← Trips</a>
+</nav>
+
+<section id="nights">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-seal">夜生活</div>
+      <div>
+        <span class="sec-tag">after dark</span>
+        <h2 class="sec-title">Bars &amp; clubs</h2>
+        <p>Four nights in Taipei, including <b>one Saturday</b>, plus Taiwan's best bar in Taichung and <b>a Tainan Saturday at TCRC</b>. All of these were checked as open in November 2026. The rankings are from Asia's 50 Best Bars.</p>
+      </div>
+    </div>
+
+    <div class="signs">
+      <div class="sign-card red reveal">
+        <div class="lightbox"><span class="v">夜店</span><h4>WAVE Club</h4></div>
+        <div class="where">ATT4Fun · Xinyi</div>
+        <p>Ranked Taipei's top club right now, with one of the biggest dance floors in the city. Mostly EDM, with some hip-hop nights. The all-you-can-drink party nights are the famous ones.</p>
+        <div class="cost">22:30 – 04:30 · open-bar nights ~NT$800</div>
+      </div>
+      <div class="sign-card red reveal">
+        <div class="lightbox"><span class="v">夜店</span><h4>AI Club</h4></div>
+        <div class="where">ATT4Fun · Xinyi</div>
+        <p>In the same building as WAVE, so it's easy to try both in one night. It leans towards bottle service, so book a table for the Saturday if you want somewhere to sit.</p>
+        <div class="cost">22:30 – 04:30 · tables for big nights</div>
+      </div>
+      <div class="sign-card white reveal">
+        <div class="lightbox"><span class="v">頂樓</span><h4>CÉ LA VI</h4></div>
+        <div class="where">48F, Breeze Nanshan · 17 Songzhi Rd, Xinyi</div>
+        <p>The highest rooftop in Taipei, looking straight at Taipei 101. It has a restaurant, sky bar and lounge, which makes it the farewell drink. On Tuesdays it only opens at 21:00.</p>
+        <div class="cost">Cocktails ~NT$450–500 · smart casual · 29 Dec from 21:00</div>
+      </div>
+      <div class="sign-card reveal">
+        <div class="lightbox"><span class="v">調酒</span><h4>To Infinity &amp; Beyond</h4></div>
+        <div class="where">13, Lane 160, Sec 1 Dunhua S Rd · Da'an · #35 Asia</div>
+        <p>A cocktail bar fitted out like a spaceship, and the highest-ranked bar in Taipei. It's near Zhongxiao Dunhua MRT.</p>
+        <div class="cost">From 20:00 · 28 Dec · book</div>
+      </div>
+      <div class="sign-card reveal">
+        <div class="lightbox"><span class="v">調酒</span><h4>Bar Mood</h4></div>
+        <div class="where">53, Lane 160, Sec 1 Dunhua S Rd · Da'an · #82 Asia</div>
+        <p>Nick Wu's bar, with drinks built on Taiwan's landscapes and culture. It's on the same lane as To Infinity &amp; Beyond, so start the Monday crawl here.</p>
+        <div class="cost">From 18:00 · 28 Dec</div>
+      </div>
+      <div class="sign-card white reveal">
+        <div class="lightbox"><span class="v">酒館</span><h4>The Public House</h4></div>
+        <div class="where">Taipei · #92 Asia · check location before you go</div>
+        <p>Locals call it the city's late-night living room. It's a busy, relaxed tavern for the last drink before the club, or instead of it.</p>
+        <div class="cost">After midnight</div>
+      </div>
+      <div class="sign-card reveal">
+        <div class="lightbox"><span class="v">調酒</span><h4>Vender</h4></div>
+        <div class="where">118 Wuquan W 4th St · Taichung · #14 Asia</div>
+        <p>The best bar in Taiwan, behind a vending-machine door you open with a coin. It's worth the trip to Taichung on its own.</p>
+        <div class="cost">6pm – 2am · 21 Dec · book</div>
+      </div>
+      <div class="sign-card reveal">
+        <div class="lightbox"><span class="v">調酒</span><h4>Bar TCRC</h4></div>
+        <div class="where">117 Xinmei St · Tainan · Asia's 50 Best 2016–18</div>
+        <p>An old warehouse with tea-infused cocktails and over 300 whiskies, and the best night out in the south. Walk-ins rarely get in, so book online.</p>
+        <div class="cost">From 20:00 · closed Sun · 26 Dec · book</div>
+      </div>
+      <div class="sign-card red reveal">
+        <div class="lightbox"><span class="v">青旅</span><h4>Hostel nights</h4></div>
+        <div class="where">Meander · Ximending, Taipei</div>
+        <p>The quickest way to find people to go out with. Meander runs events and tours (Wednesdays and Sundays), and the common room is where plans get made.</p>
+        <div class="cost">19–20 &amp; 28–29 Dec</div>
+      </div>
+    </div>
+
+    <p class="night-note reveal"><b>Timing:</b> Taipei clubs open at 22:30 and get going after midnight. Eat late and pre-drink on Lane 160. <b>Dress:</b> smart casual for rooftops and bottle clubs, and bring your passport for ID. <b>Outside Taipei:</b> nights start and finish earlier. Vender and TCRC are the big ones, so book both.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <!-- seal reads right column first, top to bottom: 一路 / 順風 -->
+    <div class="seal-4" aria-label="一路順風 — bon voyage"><span>順</span><span>一</span><span>風</span><span>路</span></div>
+    <div class="big">Send it, <em>Taiwan</em></div>
+    <div class="hand">一路順風 · two mates · one island · zero sleep</div>
+    <div class="meta">19 – 30 Dec 2026 · Taipei → Taichung → Sun Moon Lake → Chiayi → Alishan → Tainan → Kaohsiung → Taipei</div>
+    <p class="credits">Photos via Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Taipei_night_skyline_from_Elephant_Mountain_May_2025_2.jpg" target="_blank" rel="noopener">Taipei skyline</a> — 4300streetcar (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg" target="_blank" rel="noopener">Shifen</a> — xiquinhosilva (CC BY 2.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg" target="_blank" rel="noopener">Jiufen</a> — Sunkenbean (CC BY-SA 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_(Xiaoliuqiu).jpg" target="_blank" rel="noopener">Vase Rock</a> — Jun Jie Yam (CC BY 4.0) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake,_Taiwan_20230202.jpg" target="_blank" rel="noopener">Sun Moon Lake</a> — Ken Marshall (CC BY 2.0).
+      Map outline: Natural Earth (public domain).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
