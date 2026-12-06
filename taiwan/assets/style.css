@@ -484,6 +484,16 @@ footer .big{font-size:clamp(1.8rem,5vw,3rem);margin-top:22px}
 .day p{font-size:.97rem;max-width:none}
 .photos{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),230px));gap:14px;margin:16px 0 4px;max-width:none}
 .todo{margin-top:12px;padding-top:10px}
+.eats{margin-top:14px;padding:12px 16px 6px;background:#fff;border:1.5px solid var(--ink);border-left:5px solid var(--seal);border-radius:6px}
+.eats h4{font-family:'DM Mono',monospace;font-weight:500;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--seal)}
+.eats ul{list-style:none}
+.eats li{padding:8px 0;border-top:1px dashed var(--rule);font-size:.92rem}
+.eats li:first-child{border-top:0}
+.eats li b{color:var(--ink)}
+.eats li span{display:block;margin-top:2px;font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.03em;color:var(--ink-dim)}
+.day.xmas .eats{color:var(--ink-2)}
+.eats li a{color:var(--blue);text-decoration:none;border-bottom:1px solid currentColor;white-space:nowrap}
+.eats li a:hover{color:var(--seal)}
 @media(max-width:860px){.day{grid-template-columns:80px minmax(0,1fr);padding:20px 18px 18px}.day .d-stamp{width:96px;top:-22px}}
 @media(max-width:560px){
   .day{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 16px 14px}
