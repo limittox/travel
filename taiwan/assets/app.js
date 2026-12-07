@@ -92,9 +92,12 @@ const dmo=new IntersectionObserver(es=>es.forEach(e=>{
   const m=L.map(e.target,{scrollWheelZoom:false,dragging:!L.Browser.mobile,zoomSnap:.5});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
   L.polyline(lls,{color:'#c8302a',weight:2,dashArray:'3 7'}).addTo(m);
-  pts.forEach((p,i)=>L.marker(p.ll,{icon:L.divIcon({className:'dm-pin',html:''+(i+1),iconSize:[26,26]})}).addTo(m)
+  pts.forEach((p,i)=>L.marker(p.ll,{icon:L.divIcon({className:'dm-pin',html:''+(i+1),iconSize:[26,26]}),zIndexOffset:500}).addTo(m)
     .bindPopup(`<b>${i+1}. ${p.name}</b>${p.note?'<br>'+p.note:''}<br><a href="${p.url}" target="_blank" rel="noopener">Google Maps →</a>`));
-  m.fitBounds(lls,{padding:[28,28],maxZoom:16});
+  const food=e.target.food;
+  food.forEach(f=>L.marker(f.ll,{icon:L.divIcon({className:'dm-food',html:'<i></i>',iconSize:[18,18],iconAnchor:[9,22],popupAnchor:[0,-20]}),title:f.name}).addTo(m)
+    .bindPopup(`<b>${f.name}</b><br>Food option<br><a href="${f.url}" target="_blank" rel="noopener">Google Maps →</a>`));
+  m.fitBounds(lls.concat(food.map(f=>f.ll)),{padding:[28,28],maxZoom:16});
 }),{rootMargin:'400px'});
 document.querySelectorAll('.daymap').forEach(el=>{
   const pts=el.dataset.pts.split(';').map(s=>{
@@ -106,7 +109,15 @@ document.querySelectorAll('.daymap').forEach(el=>{
   const c=el.querySelector('.dm-canvas');
   if(!window.L){c.remove();return}
   if(L.Browser.mobile) c.insertAdjacentHTML('afterend','<p class="dm-hint">Pinch with two fingers to move the map · tap a pin for details</p>');
-  c.pts=pts; dmo.observe(c);
+  c.pts=pts; c.food=[]; dmo.observe(c);
+});
+// Food pins: a food option with data-ll="lat,lng" goes on whichever of its day's maps has the nearest stop.
+document.querySelectorAll('.eats li[data-ll]').forEach(li=>{
+  const ll=li.dataset.ll.split(',').map(Number), near=c=>Math.min(...c.pts.map(p=>Math.hypot(p.ll[0]-ll[0],p.ll[1]-ll[1])));
+  const c=[...li.closest('.day').querySelectorAll('.dm-canvas')].sort((a,b)=>near(a)-near(b))[0];
+  if(!c) return;
+  if(!c.food.length) c.insertAdjacentHTML('afterend','<p class="dm-hint">Yellow pins are the food options below</p>');
+  c.food.push({ll,name:li.querySelector('b').textContent,url:li.querySelector('a').href});
 });
 
 // Nav + reveals.
