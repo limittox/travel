@@ -81,6 +81,34 @@ document.querySelectorAll('.receipt').forEach(rc=>{
   rc.querySelector('.qrs').innerHTML=qr()+qr();
 });
 
+// Day maps (plan page): numbered pins in visiting order, built from data-pts="Name · note|lat|lng;…".
+// The numbered list is written first, so the stops still show if Leaflet or the tiles fail to load.
+const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Taiwan');
+const dmo=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  dmo.unobserve(e.target);
+  const pts=e.target.pts, lls=pts.map(p=>p.ll);
+  // One-finger drag stays off on phones so the map doesn't trap page scrolling; pinch still moves it.
+  const m=L.map(e.target,{scrollWheelZoom:false,dragging:!L.Browser.mobile,zoomSnap:.5});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+  L.polyline(lls,{color:'#c8302a',weight:2,dashArray:'3 7'}).addTo(m);
+  pts.forEach((p,i)=>L.marker(p.ll,{icon:L.divIcon({className:'dm-pin',html:''+(i+1),iconSize:[26,26]})}).addTo(m)
+    .bindPopup(`<b>${i+1}. ${p.name}</b>${p.note?'<br>'+p.note:''}<br><a href="${p.url}" target="_blank" rel="noopener">Google Maps →</a>`));
+  m.fitBounds(lls,{padding:[28,28],maxZoom:16});
+}),{rootMargin:'400px'});
+document.querySelectorAll('.daymap').forEach(el=>{
+  const pts=el.dataset.pts.split(';').map(s=>{
+    const [label,lat,lng]=s.split('|'), [name,note]=label.split(' · ');
+    return {name,note,ll:[+lat,+lng],url:gmap(name+' '+(el.dataset.near||''))};
+  });
+  el.innerHTML=`<h4>${el.dataset.title}</h4><div class="dm-canvas"></div><ol>`+
+    pts.map(p=>`<li><a href="${p.url}" target="_blank" rel="noopener">${p.name}</a>${p.note?`<small>${p.note}</small>`:''}</li>`).join('')+'</ol>';
+  const c=el.querySelector('.dm-canvas');
+  if(!window.L){c.remove();return}
+  if(L.Browser.mobile) c.insertAdjacentHTML('afterend','<p class="dm-hint">Pinch with two fingers to move the map · tap a pin for details</p>');
+  c.pts=pts; dmo.observe(c);
+});
+
 // Nav + reveals.
 const nav=document.getElementById('nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));

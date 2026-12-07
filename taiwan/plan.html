@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="sub">
@@ -85,6 +86,7 @@
           <p>Afternoon: a private hot-spring room at <b>Spring City Resort</b> in Beitou (NT$1,200 for two, 60 minutes) to recover from the overnight flight. The private rooms are open 24 hours, so it doesn't matter how late you sleep. You can't book ahead: sign up at the desk and expect a wait on a Saturday. A free shuttle runs from the MRT station.</p>
           <p>Evening: Ximending street food, meet people in the hostel common room, then <b>Saturday night in Xinyi at WAVE or AI Club</b>.</p>
           <div class="todo"><span>Land 04:20</span><span>Airport MRT</span><span>Sleep till lunch</span><span>Spring City Resort</span><span>Ximending</span><span class="hot">WAVE / AI Club</span></div>
+          <div class="daymap" data-title="Map · Taipei" data-near="Taipei" data-pts="Taipei Main Station · Airport MRT arrives here|25.0477|121.5171;Meander Taipei · hostel, Ximending|25.0438|121.5025;Spring City Resort · Beitou hot spring|25.1378|121.5137;ATT 4 FUN · WAVE and AI Club|25.0353|121.5660"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -109,6 +111,7 @@
             <figure class="snap"><span class="tape pink"></span><img src="assets/jiufen.webp" alt="Jiufen old street lit by red lanterns at night" loading="lazy"><figcaption>Jiufen after dark</figcaption></figure>
           </div>
           <div class="todo"><span>Meet 11:15, East Gate 3</span><span>Yehliu Geopark</span><span>Shifen Waterfall</span><span class="hot">Sky lantern</span><span class="hot">Jiufen after dark</span><span>Back 20:30</span></div>
+          <div class="daymap" data-title="Map · the bus tour" data-near="" data-pts="Taipei Main Station · meet 11:15 at East Gate 3|25.0477|121.5171;Yehliu Geopark · Queen's Head rock|25.2113|121.6964;Shifen Old Street · after the waterfall, 1 km up the road|25.0438|121.7773;Jiufen Old Street · after dark|25.1086|121.8444;Raohe Night Market · optional, after the tour|25.0513|121.5776"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -130,6 +133,7 @@
           <p>Afternoon, all in the West District: <b>MINIMAL</b> first, the ice cream shop that won a Michelin star in 2024. It's takeaway only now, two flavours for about NT$200, cash only. It closes at about 17:30 and can sell out, so go by 15:30. It was closed for a spell and due to reopen on 4 Dec, so check Google Maps on the day. Then wander <b>Shenji New Village</b>, where the shops start closing around 18:00, and walk the <b>Calligraphy Greenway</b> next door.</p>
           <p>Night: <b>Fengjia Night Market</b>, then <b>Vender</b>, #14 on Asia's 50 Best Bars and the best bar in Taiwan. You open its vending-machine door with a coin. Book a table.</p>
           <div class="todo"><span>HSR → Taichung</span><span>OKU Hotel</span><span class="hot">MINIMAL ice cream</span><span>Shenji New Village</span><span>Calligraphy Greenway</span><span>Fengjia Night Market</span><span class="hot">Vender</span></div>
+          <div class="daymap" data-title="Map · Taichung" data-near="Taichung" data-pts="Taichung HSR Station · bus 159 into town|24.1117|120.6158;OKU Hotel · drop bags|24.1458|120.6762;MINIMAL · ice cream, go by 15:30|24.1517|120.6623;Shenji New Village · Calligraphy Greenway is next door|24.1433|120.6613;Fengjia Night Market|24.1774|120.6466;Vender · book a table|24.1356|120.6625"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -151,6 +155,7 @@
           <p>Afternoon: the <b>ropeway</b>, a lakeside walk from Ita Thao, over the hills to the Formosan Aboriginal Culture Village. Your ticket covers the ropeway and the theme-park rides. Then sunset on the water and dinner on Ita Thao's food street.</p>
           <div class="photos"><figure class="snap"><span class="tape pink"></span><img src="assets/sunmoon.webp" alt="Sun Moon Lake surrounded by mountains" loading="lazy"><figcaption>Sun Moon Lake</figcaption></figure></div>
           <div class="todo"><span>Bus → Sun Moon Lake</span><span>Boat to Ita Thao</span><span>Ropeway</span><span class="hot">Theme-park rides</span><span>Lake sunset</span></div>
+          <div class="daymap" data-title="Map · Sun Moon Lake" data-near="Sun Moon Lake" data-pts="Shuishe Pier · the bus from Taichung stops here|23.8644|120.9119;Ita Thao Pier · boat across|23.8496|120.9288;Meet Sun Moon Lake · hotel|23.8487|120.9305;Sun Moon Lake Ropeway · lakeside station|23.8510|120.9359;Formosan Aboriginal Culture Village · theme-park rides|23.8650|120.9486"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -172,6 +177,8 @@
           <p>Morning: rent bikes for the lakeside cycle path, or take a boat across the lake. Then the bus back to Taichung HSR, the high-speed train to <b>Chiayi</b> and the shuttle bus into town. Allow about 3.5 hours door to door. Check in at <b>Holiday Inn Express Chiayi</b>, about five minutes' walk from the back of Chiayi train station.</p>
           <p>Dinner is Chiayi's famous dish, <b>turkey rice</b> (火雞肉飯), at <b>Wenhua Road Night Market</b>, open every night. Then an early night, because tomorrow's bus leaves at 06:05.</p>
           <div class="todo"><span>Lake cycle</span><span>HSR → Chiayi</span><span class="hot">Turkey rice</span><span>Wenhua Road Night Market</span></div>
+          <div class="daymap" data-title="Map · morning at Sun Moon Lake" data-near="Sun Moon Lake" data-pts="Meet Sun Moon Lake · hotel|23.8487|120.9305;Ita Thao Pier · boat to Shuishe|23.8496|120.9288;Shuishe Pier · cycle path, and the bus back to Taichung|23.8644|120.9119;Xiangshan Visitor Center · far end of the cycle path|23.8520|120.9021"></div>
+          <div class="daymap" data-title="Map · evening in Chiayi" data-near="Chiayi" data-pts="Chiayi Station · the HSR shuttle bus drops you here|23.4792|120.4412;Holiday Inn Express Chiayi · hotel, behind the station|23.4809|120.4379;Wenhua Road Night Market · turkey rice|23.4777|120.4498"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -191,6 +198,7 @@
           <p>Take <b>bus 7322</b> from the front of Chiayi train station at 06:05 (or 07:10), about 2.5 hours up a very winding road, so take motion sickness tablets. Entry to the forest park is NT$300, or NT$150 if you show your bus ticket. Walk the loop through the giant cypress forest: the Sister Ponds, the Giant Tree Boardwalk and the old sacred trees. It's near freezing up there in the morning, so bring a proper jacket.</p>
           <p>Come down on the <b>Alishan Forest Railway</b> at 11:50, reaching Chiayi at 15:45. Seats sell out, so book online. Or stay longer on the trails and take a bus down (the last one leaves at 17:10). It's an ordinary Thursday, so it should be quieter than the long weekend. Christmas Eve dinner back in Chiayi: more turkey rice, the closest Taiwan gets to a Christmas turkey.</p>
           <div class="todo"><span class="hot">Bus 7322 06:05</span><span>Cypress forest walk</span><span class="hot">Forest railway 11:50</span><span>Christmas Eve turkey rice</span></div>
+          <div class="daymap" data-title="Map · Alishan" data-near="Alishan" data-pts="Alishan Bus Station · bus 7322 arrives|23.5084|120.8016;Sister Ponds|23.5190|120.8143;Giant Tree Boardwalk · the old sacred trees|23.5181|120.8081;Alishan Station · forest railway down at 11:50|23.5100|120.8043"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -210,6 +218,7 @@
           <p>Sleep in, then check out and take the regular train from Chiayi to <b>Tainan</b> (about an hour). Drop your bags in the West Central District and wander the old town's lanes.</p>
           <p>Night: <b>Christmas dinner</b> somewhere good. It's a public holiday and a Friday, so book ahead. Or graze at Dadong Night Market, which opens on Fridays. Then <b>Shennong Street</b> after dark, when the old shophouses light up and the small bars open.</p>
           <div class="todo"><span>Train → Tainan</span><span>Old town wander</span><span class="hot">Christmas dinner</span><span class="hot">Shennong Street bars</span></div>
+          <div class="daymap" data-title="Map · Tainan" data-near="Tainan" data-pts="Tainan Station|22.9974|120.2138;Hotel Initial-Tainan · drop bags|22.9950|120.1952;A-Xia Restaurant · Christmas dinner pick|22.9941|120.2036;Shennong Street · bars after dark|22.9970|120.1977;Dadong Night Market · the other dinner option|22.9826|120.2192"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -230,6 +239,7 @@
           <p>Tainan is Taiwan's food capital, so start with <b>beef soup</b> for brunch (a Tainan thing, made with beef that arrives fresh overnight). Then out to <b>Anping</b> for the old streets, and a bamboo raft through the <b>Sicao Green Tunnel</b>, a mangrove channel (NT$200, about 30 minutes, open 08:00–16:00).</p>
           <p>Night: <b>Garden Night Market</b> (open Thursday, Saturday and Sunday), then <b>Bar TCRC</b>, a former Asia's 50 Best bar with tea-infused cocktails and 300+ whiskies. It's open Monday to Saturday from 20:00. Walk-ins usually miss out and bookings reportedly open at the start of each month, so book now. They posted a notice about closures and hour changes in November, so check it.</p>
           <div class="todo"><span class="hot">Beef soup brunch</span><span>Anping</span><span>Sicao mangrove raft</span><span>Garden Night Market</span><span class="hot">TCRC</span></div>
+          <div class="daymap" data-title="Map · Tainan and Anping" data-near="Tainan" data-pts="Hotel Initial-Tainan|22.9950|120.1952;Wen Zhang Beef Soup · brunch|22.9987|120.1697;Anping Old Street|23.0007|120.1624;Sicao Green Tunnel · mangrove raft, until 16:00|23.0193|120.1359;Garden Night Market|23.0104|120.1996;Bar TCRC · from 20:00|22.9968|120.2008"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -251,6 +261,8 @@
           <p>Rent <b>electric scooters</b> (one rider each, no licence needed) and lap the coral island. Snorkel with <b>green turtles</b> straight off the shore. The water is 22–26°C, so hire a wetsuit. Turtles are likely but not guaranteed. In winter, <b>the last boats back leave around 17:15</b>, so don't miss it. Back in Kaohsiung, dinner is <b>Liuhe Night Market</b>, open every night and about ten minutes' walk from the hotel.</p>
           <div class="photos"><figure class="snap"><span class="tape"></span><img src="assets/liuqiu.webp" alt="Vase Rock on Xiaoliuqiu island" loading="lazy"><figcaption>Vase Rock, Xiaoliuqiu</figcaption></figure></div>
           <div class="todo"><span>Train → Kaohsiung</span><span>Ferry from Donggang</span><span class="hot">Turtle snorkel</span><span>E-scooters</span><span>Last boat ~17:15</span><span>Liuhe Night Market</span></div>
+          <div class="daymap" data-title="Map · Kaohsiung, morning and night" data-near="Kaohsiung" data-pts="Kaohsiung Main Station · train from Tainan|22.6394|120.3040;Fullon Poshtel · drop bags first|22.6297|120.2942;Liuhe Night Market · dinner|22.6323|120.2998"></div>
+          <div class="daymap" data-title="Map · Xiaoliuqiu island" data-near="Xiaoliuqiu" data-pts="Baisha Pier · the ferry from Donggang lands here|22.3525|120.3835;Vase Rock · snorkelling off the shore|22.3557|120.3807;Beauty Cave|22.3545|120.3754;Zhong Ao Beach|22.3500|120.3888"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -270,6 +282,8 @@
           <p>Slow morning. On the way to the train, stop at <b>Lotus Pond</b>, next to Zuoying station, for the Dragon and Tiger Pagodas (reopened after a long restoration). Then the high-speed train from Zuoying to Taipei (about 1.5–2 hours) and check back in at Meander.</p>
           <p>Night: a Monday crawl along Lane 160 of Dunhua South Road. Start at <b>Bar Mood</b> (#82 in Asia, open from 18:00), then <b>To Infinity &amp; Beyond</b> on the same lane (#35 in Asia, open from 20:00). Both open on Mondays, and a weeknight is your best chance of a seat.</p>
           <div class="todo"><span>Lotus Pond</span><span>HSR → Taipei</span><span>Bar Mood</span><span class="hot">To Infinity &amp; Beyond</span></div>
+          <div class="daymap" data-title="Map · morning in Kaohsiung" data-near="Kaohsiung" data-pts="Fullon Poshtel|22.6297|120.2942;Dragon and Tiger Pagodas · Lotus Pond|22.6805|120.2924;Zuoying HSR Station · train to Taipei|22.6871|120.3077"></div>
+          <div class="daymap" data-title="Map · night in Taipei" data-near="Taipei" data-pts="Taipei Main Station|25.0477|121.5171;Meander Taipei · check back in|25.0438|121.5025;Bar Mood · then To Infinity &amp; Beyond, same lane|25.0436|121.5474"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -289,6 +303,7 @@
           <p>The last full day. <b>Skyline 460</b>: a harnessed walk around the outside of Taipei 101, 460 metres up. It's NT$3,000 each and about 50 minutes, with sessions at 14:00 or 15:00. Check in 30 minutes early with photo ID. Book ahead, and wear trousers and flat shoes. It's cancelled in bad weather.</p>
           <p>Then the stairs up <b>Elephant Mountain</b> for sunset over Taipei 101 (the photo at the top of this page), dinner in Xinyi and a farewell drink on the 48th floor at <b>CÉ LA VI</b>, which opens at 21:00 on Tuesdays. Don't go too late, because tomorrow's flight is at 14:30.</p>
           <div class="todo"><span>Last shopping</span><span class="hot">Skyline 460</span><span>Elephant Mountain sunset</span><span class="hot">CÉ LA VI from 21:00</span></div>
+          <div class="daymap" data-title="Map · Xinyi" data-near="Taipei" data-pts="Taipei 101 · Skyline 460|25.0338|121.5645;Elephant Mountain · Six Boulders viewpoint, sunset|25.0269|121.5742;CÉ LA VI · 48F Breeze Nanshan, from 21:00|25.0344|121.5663"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -309,6 +324,7 @@
           <p>Have one last Taiwanese breakfast, then take the express Airport MRT from Taipei Main by about 11:00 (about 40 minutes to Terminal 2). Check in with China Airlines by 12:00 for <b>CI915 at 14:30</b>.</p>
           <p>You land in Hong Kong at 16:35 with 2h 50m before <b>QF128 at 19:25</b>, and both use Terminal 1. Land in Sydney at <b>07:55 on the 31st</b>. Have a nap, then it's New Year's Eve.</p>
           <div class="todo"><span>Airport MRT by 11:00</span><span>CI915 14:30</span><span>HKG 2h 50m</span><span class="hot">Land SYD 07:55 · NYE</span></div>
+          <div class="daymap" data-title="Map · to the airport train" data-near="Taipei" data-pts="Meander Taipei|25.0438|121.5025;Taipei Main Station · Airport MRT, by 11:00|25.0477|121.5171"></div>
           <div class="eats">
             <h4>Food options</h4>
             <ul>
@@ -341,6 +357,7 @@
   </div>
 </footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
